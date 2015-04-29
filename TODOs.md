@@ -67,6 +67,8 @@
 
 **\[@nobody\] 帖子和漫画的离线阅读**
 
+**\[@nobody\] 显示动态 gif**
+
 **\[@nobody\] ThreadListActivity 需要支持自定义排序？**
 
 **\[@nobody\] 用户私信聊天需要能自动刷新？**
